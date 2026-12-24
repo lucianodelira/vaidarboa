@@ -1,0 +1,14 @@
+# Link headers for AI agent discovery
+<IfModule mod_headers.c>
+  Header set Link "<https://vaidarboa.online/llms.txt>; rel=\"describedby\"; type=\"text/plain\", <https://vaidarboa.online/index.md>; rel=\"alternate\"; type=\"text/markdown\""
+</IfModule>
+
+# Ensure correct MIME types
+<IfModule mod_mime.c>
+  AddType text/plain .txt
+  AddType text/markdown .md
+  AddType application/json .json
+</IfModule>
+
+# Custom 404
+ErrorDocument 404 /404.html

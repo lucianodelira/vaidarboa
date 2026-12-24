@@ -1,0 +1,17 @@
+# VAIDARBOA
+
+> Site da VaidarBoa em vaidarboa.online: plataforma de apostas online com segurança, pagamentos instantâneos via Pix, resultados atualizados, loterias e palpites esportivos, com suporte 24h.
+
+## Páginas
+
+- [Início](https://vaidarboa.online/): apostas online, resultados e palpites.
+- [Sobre](https://vaidarboa.online/about.html): o que é a VaidarBoa.
+- [Contato](https://vaidarboa.online/contact.html): como falar com o suporte.
+- [Termos de Uso](https://vaidarboa.online/terms.html): condições de uso e jogo responsável (18+).
+- [Privacidade](https://vaidarboa.online/privacy.html): política de privacidade e LGPD.
+- [Mapa do site](https://vaidarboa.online/sitemap.xml)
+- [Versão em Markdown](https://vaidarboa.online/index.md)
+
+## Contato
+
+- E-mail: contato@vaidarboa.online

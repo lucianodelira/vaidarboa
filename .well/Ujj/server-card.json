@@ -1,0 +1,13 @@
+{
+  "name": "VAIDARBOA",
+  "version": "1.0.0",
+  "description": "Recursos legíveis por agentes do site da VaidarBoa (vaidarboa.online).",
+  "endpoint": "https://vaidarboa.online/llms.txt",
+  "capabilities": { "resources": { "listChanged": false } },
+  "resources": [
+    { "uri": "https://vaidarboa.online/llms.txt", "name": "llms.txt", "mimeType": "text/plain" },
+    { "uri": "https://vaidarboa.online/sitemap.xml", "name": "sitemap.xml", "mimeType": "application/xml" },
+    { "uri": "https://vaidarboa.online/index.md", "name": "index.md", "mimeType": "text/markdown" }
+  ],
+  "tools": []
+}

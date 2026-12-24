@@ -1,11 +1,4 @@
-<?xml version="1.0" standalone="no"?>
-<!DOCTYPE svg PUBLIC "-//W3C//DTD SVG 20010904//EN"
- "http://www.w3.org/TR/2001/REC-SVG-20010904/DTD/svg10.dtd">
-<svg version="1.0" xmlns="http://www.w3.org/2000/svg"
- width="32.000000pt" height="32.000000pt" viewBox="0 0 32.000000 32.000000"
- preserveAspectRatio="xMidYMid meet">
-
-<g transform="translate(0.000000,32.000000) scale(0.100000,-0.100000)"
-fill="#000000" stroke="none">
-</g>
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32">
+  <image href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAEkklEQVR4nO2Ub0wTdxjHv7/f7+68wumx0kJb1JYNhAEmjCxWQEEciZmViUvYn+o2thcD5kRfSCoSGSQuSyNLNl/szZbMLIZse7EXamRNttkNyKox0Q4zxAiYCIiQhT8pUNve/faiYcGZbdToliV8ksvlcs/zve/z3PP8gBVWWOE/hiSa4HwWSvJqSFoUIEuzKbAwh8jFywg9Qn9xGIvf974MB+fgf3ftfQmOpTn/hLCcoMVKc7OwgXPo575C6PTXSJJWAYwClALZT2H+yHtQ8nKxAcAtsszeLsvAIhpDZOoOqO8HSFeCEE59CoyNAr8OAIFLkH76FjRKEUlEMyEDiIGsSQXG7wI2KzB4E/jeD0Qj8S6Y0wBCEpsrmkiwrgHCKqClCdA58PMlYGQMKNwEDA4DKSmJqMVJqAOUggPAxs3Ati3AR58Avd8BTxcBPT8C134BOI/HPBYDoghR0xCJzSK8vw4wyEDHx8DEBPBkJsLbnge9fBXiYzMwMoYxxiAxIyTZCDS33/daBoCRUYwlokkIIaCUQtM0MMag6zoYY4jFYqA0PiK6rkMUBIgS8GoN32AyaUboAjjXAaJzRgXKCejEhD55+kv9hqYxUErAOf7QXdTRdR2CIEDTNHC+5G8tfmyJs0QKeXhyc3Ol3bt3WwDA7XY7MjMzhaampk0AUF5enlJYWGgAgKNHj5Z0dJyoenHPCzYAOHhwf2HRMxuTkpIkHD/eVun1vr+zvHxLCgFQXV1tbWlpKa2vr89zOBxCa2trmdfr3ZmTkyMRQtDc3FysKAoBADo9PR2rq6t7p6ysTHW5XK7S0tJ1hw8f/tzpdCrFxcW5TqczMzk5GdXV1W+fPXuuu77h3caCggK5oeHAB+69bzxnta4Td+xwvX7t2vXrXm/HhzxeyCt5eXmFNTU1b508efIIIYT09/ffaGxs3FNRUfHEoUOHPquqqloPAHR8fFz3+XzfdHV13Txz5szZhoYGTyAQ6Gxra/OYzea0aDQao5QSQgillJJwOBxqb28/MDg4eLGysvK1Xbt25YuiKLvd7jeHh4evEkIgCIKkKEoKY0yMRCJhxhjjnHOLxbL+2LFjrb29vV94PJ4TqqoSQghBWloa3bdvX9H58+f7CgoKzH6/f2zr1q0WQRBYMBi8OzAwEPF4PJtVVV3T09NzRVEU2e/3j2ZnZysOh8M4NDT028zMTMRut6/p6uqadLlcaTk5OeumpqZmfT7fUG1trVOWZfnChQtX0tPTV3d3d49WVFSsDwQCIw/MhMVioWazmQqCAFmWIYoi8vPzVwGALMswmUxUVVWydu1aJssyACArK0s0GAwQRRHp6elUURRit9uFjIwMZjQayeIWmEymB05eAYhvAKUUkiShpKTEAgB2u90yOTk5FQwG7zidTrvVap3UNI3bbDY1FAqFo9Goxhijt2/fnt2+fXteX1/frbm5uYjNZlPn5+fvEUJIRkZG6sLCwr3p6ek5s9msiqIodHZ29odCIc4Yg6Zp97tZunqpqankz6v5sBBCYDAYHonWfaJ/9UwI+ffOkRVW+N/zO4C6lKti7DvOAAAAAElFTkSuQmCC" width="32" height="32"/>
 </svg>
